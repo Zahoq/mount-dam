@@ -1,6 +1,6 @@
 # mount-dam
 
-A React library for conditionally mounting/unmounting components based on last focused chain state. Library main purpose is to reduce memory consumption by reducing number of mounted elements. When a "dam condition" is not met, only the focused components path remains mounted.
+A React library for conditionally mounting/unmounting components based on last focused chain state. Library main purpose is to reduce memory consumption by reducing number of mounted elements. Mainly to be used in TV applications, where developers may want to unmount screens in the navigation stack, but not entirely, to maintain last focused elements path when user navigates back. When a "dam condition" is not met, only the focused components path remains mounted.
 
 ## Key Concepts
 
